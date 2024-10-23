@@ -1,7 +1,20 @@
-| **Objetivos del Sistema** | 
-|---------------------------|
-| OBJ-1: Gestionar los servicios ofrecidos por los usuarios. | 
-| OBJ-2: Gestionar a los usuarios prestadores de servicios | 
-| OBJ-3: Gestionar las solicitudes de servicios | 
-| OBJ-4: Gestionar el sistema de criptomonedas | 
-| OBJ-5: Gestionar la seguridad y el soporte de la plataforma | 
+| **ID**   | OBJ–01 Gestionar los servicios ofrecidos por los usuarios.  |
+|----------|-----------------------------------------|
+| **Descripción** | Registrar y catalogar los servicios que los usuarios ofrecen (por ejemplo, plomería, jardinería, reparaciones, clases, etc.). |
+| **Estabilidad** | Alta |
+| **Comentarios** | Ninguno |
+
+
+| **ID**   | OBJ–02 Gestionar a los usuarios prestadores de servicios |
+|----------|-----------------------------------------|
+| **Descripción** | Facilitar el registro y verificación de los usuarios prestadores de servicios, asegurando que cumplan con los requisitos establecidos. |
+| **Estabilidad** | Alta |
+| **Comentarios** | Ninguno |
+
+| **ID**   | OBJ–03 Gestionar las solicitudes de servicios |
+|----------|-----------------------------------------|
+| **Descripción** | Permitir que los usuarios soliciten servicios específicos de otros miembros de la plataforma |
+| **Estabilidad** | Alta |
+| **Comentarios** | Ninguno |
+
+
