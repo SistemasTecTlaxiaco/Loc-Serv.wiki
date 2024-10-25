@@ -1,13 +1,13 @@
 aqui va info del catalogo de requisitos del sistema
 
-## 1  Requisitos de almacenamiento de información
+## 1.  Requisitos de almacenamiento de información
 
-## 2  Requisitos funcionales
+## 2.  Requisitos funcionales
 
-###  2.1  Diagramas de casos de uso
+###  2.1.  Diagramas de casos de uso
 
-###  2.3  Definición de actores
+###  2.2.  Definición de actores
 
-###  2.4  Casos de uso del sistema
+###  2.3.  Casos de uso del sistema
 
-##  3  Requisitos no funcionales
+##  3.  Requisitos no funcionales
