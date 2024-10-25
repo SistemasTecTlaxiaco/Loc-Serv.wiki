@@ -19,7 +19,7 @@
 
 ---
 
-# Objetivos Del Proyecto
+# 6.1 Objetivos Del Proyecto
 
 | **OBJ–01**     | Diseñar el prototipo de la plataforma.               |
 |----------------|-----------------------------------------------------|
