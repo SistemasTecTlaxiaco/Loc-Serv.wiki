@@ -1,4 +1,3 @@
-# Introducción
 
 Las comunidades enfrentan desafíos significativos en el acceso a servicios locales y en la optimización de habilidades y recursos disponibles. La necesidad de una plataforma que facilite el intercambio de servicios se vuelve imperativa, especialmente en contextos donde las limitaciones económicas impiden que los individuos accedan a lo que necesitan. Esta nueva solución se centra en una plataforma innovadora que permite a los usuarios intercambiar servicios locales, utilizando un sistema que empareja a las personas según sus habilidades y necesidades específicas. Y las características con las cuenta dicha plataforma seria:
 
