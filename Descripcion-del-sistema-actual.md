@@ -1,8 +1,8 @@
-## Descripción del Sistema Actual
+###  Descripción del Sistema Actual
 
 El sistema actual que existe en nuestra comunidad para el intercambio de servicios se basa en acuerdos informales entre los miembros. Este proceso es desorganizado y presenta varios inconvenientes, como la falta de un registro formal de los intercambios y la dificultad para encontrar personas que ofrezcan o necesiten servicios específicos. Se presenta un análisis utilizando un Diagrama de Actividad para mostrar cómo se lleva a cabo actualmente el intercambio de servicios:
 
-## Diagrama de Actividad
+###  Diagrama de Actividad
 
 **Usuario A identifica una necesidad**:  
 Una persona necesita un servicio, por ejemplo, reparación de electrodomésticos.
