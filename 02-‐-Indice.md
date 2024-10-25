@@ -1,9 +1,8 @@
-# Índice
 
-- [Página 1](pagina1)
-- [Página 2](pagina2)
-- [Página 3](pagina3)
-- [Página 4](pagina4)
+- [03 Introducción](pagina1)
+- [04 Participantes del Proyecto](pagina2)
+- [05 Descripción del Sistema Actual](pagina3)
+- [06 Objetivos del Sistema](pagina4)
 - [Página 5](pagina5)
 - [Página 6](pagina6)
 - [Página 7](pagina7)
