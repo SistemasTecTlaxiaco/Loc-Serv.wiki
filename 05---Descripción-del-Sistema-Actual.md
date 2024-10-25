@@ -10,14 +10,8 @@ Una persona necesita un servicio, por ejemplo, reparación de electrodomésticos
 **Usuario A contacta manualmente a conocidos**:  
 El usuario busca entre sus contactos cercanos si alguien puede ofrecer el servicio requerido.
 
-**Búsqueda de oferente**:  
-Si el contacto no puede ayudar, el usuario intenta ampliar su búsqueda, preguntando a más personas de manera informal.
+**Búsqueda de un usuario al cual ofrecer el servicio**:  
+Si el contacto no puede ayudar, el usuario intenta ampliar su búsqueda, preguntando a más personas.
 
 **Negociación del servicio**:  
-Una vez encontrado un oferente, se negocia el servicio, normalmente sin contratos o garantías.
-
-**Intercambio**:  
-El servicio es ofrecido y se realiza el intercambio, ya sea en efectivo o en especie.
-
-**Sin seguimiento ni calificación**:  
-No existe un sistema formal de evaluación o registro del servicio, lo que hace difícil generar confianza o mejorar la calidad de los intercambios.
+Una vez encontrado un usuario al cual ofrecer el servicio, se negocia el servicio, normalmente sin contratos o garantías.
