@@ -1,7 +1,7 @@
 1. [Tabla 1: Participantes Del Proyecto](04---participantes-del-proyecto)
 2. [Tabla 2: Objetivos del Sistema](06---objetivos-del-sistema)
 3. [Tabla 3: Objetivos del Proyecto](06---objetivos-del-sistema)
-4. [Tabla 4: Requisitos de almacenamiento de información](07---catalogo-de-requisitos-del-sistema)
+4. [Tabla 4: Requisitos de almacenamiento de información](07---Catálogo-de-Requisitos-del-Sistema)
 5. [Tabla 5: Diagramas de casos de uso](07---catalogo-de-requisitos-del-sistema)
 6. [Tabla 6: Definición de actores](07---catalogo-de-requisitos-del-sistema)
 7. [Tabla 7: Casos de uso del sistema](07---catalogo-de-requisitos-del-sistema)
