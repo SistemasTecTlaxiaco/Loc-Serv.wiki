@@ -1,6 +1,11 @@
-aqui va info del catalogo de requisitos del sistema
 
 ## 1.  Requisitos de almacenamiento de información
+| RI  | RI01 ALMACENAMIENTO DE DATOS DE USUARIO |
+| --- | --------------------------------------- |
+| **Descripción** | Al registrarse en la plataforma se guardarán dichos datos para poder dar informes sobre el servicio y las habilidades que tiene cada usuario. |
+| **Estabilidad** | Alta |
+| **Comentarios** | Ninguno |
+
 
 ## 2.  Requisitos funcionales
 
