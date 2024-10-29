@@ -6,3 +6,6 @@
 6. [Tabla 6: Definición de actores](07---Catálogo-de-Requisitos-del-Sistema)
 7. [Tabla 7: Casos de uso del sistema](07---Catálogo-de-Requisitos-del-Sistema)
 8. [Tabla 8: Requisitos no funcionales](07---Catálogo-de-Requisitos-del-Sistema)
+9. [Tabla 9: Matriz de rastreabilidad objetivos](08---Matriz-de-rastreabilidad-objetivos)
+10. [Tabla 10: Conflictos pendientes de resolución](09---Conflictos-pendientes-de-resolución)
+11. [Tabla 11: Glosario de Términos](10---Glosario-de-Términos)
