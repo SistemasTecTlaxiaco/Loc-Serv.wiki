@@ -1,10 +1,22 @@
 
 ## 1.  Requisitos de almacenamiento de información
-| RI  | RI01 ALMACENAMIENTO DE DATOS DE USUARIO |
-| --- | --------------------------------------- |
-| **Descripción** | Al registrarse en la plataforma se guardarán dichos datos para poder dar informes sobre el servicio y las habilidades que tiene cada usuario. |
-| **Estabilidad** | Alta |
-| **Comentarios** | Ninguno |
+
+| **ID**                          | **Plataforma de Intercambio de Servicios Locales**                                                                                                                                                            |
+|---------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Identificador y nombre descriptivo** | RI–02 Plataforma de Intercambio de Servicios Locales                                                                                                                                                        |
+| **Versión**                     | 1.0 (2024-10-22)                                                                                                                                                                                                   |
+| **Autores**                     | • Ana Kimberly (Estudiante) • Ameli (Estudiante) • Vanessa (Estudiante)                                                                                                                                                           |
+| **Fuentes**                     | • Investigación de necesidades locales (Organización de investigación)                                                                                                                                               |
+| **Objetivos asociados**         | • OBJ–02 Facilitar el intercambio de servicios locales entre usuarios mediante un sistema de emparejamiento basado en habilidades y necesidades                                                                   |
+| **Descripción**                 | El sistema deberá almacenar información relevante para facilitar el intercambio de servicios locales entre usuarios utilizando un sistema de emparejamiento basado en habilidades y necesidades específicas.        |
+| **Datos específicos**           | • Registro de usuarios con habilidades y necesidades específicas<br>• Registro y validación de criptomonedas ganadas por ofrecer servicios<br>• Sistema de emparejamiento inteligente por proximidad                  |
+| **Intervalo temporal**          | Sólo presente                                                                                                                                                                                                       |
+| **Requisitos asociados**        | • R2–01 Intercambio de criptomonedas entre usuarios para solicitar servicios                                                                                                                                        |
+| **Importancia**                 | Alta                                                                                                                                                                                                                |
+| **Urgencia**                    | Alta                                                                                                                                                                                                                |
+| **Estado**                      | En planificación                                                                                                                                                                                                    |
+| **Estabilidad**                 | Moderada                                                                                                                                                                                                            |
+| **Comentarios**                 | Ninguno                                                                                                                                                                                                             |
 
 
 ## 2.  Requisitos funcionales
