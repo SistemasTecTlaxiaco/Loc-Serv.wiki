@@ -17,6 +17,7 @@
 | **Estabilidad**          | Alta                                |
 | **Comentarios**          | Ninguno                             |
 
+
 | **RI–002**               | **Gestión de usuarios prestadores de servicios** |
 |--------------------------|--------------------------------------------------|
 | **Versión**              | 1.0 (31/10/2024)                                 |
@@ -48,6 +49,7 @@
 | **Estado**               | En desarrollo                           |
 | **Estabilidad**          | Alta                                    |
 | **Comentarios**          | Ninguno                                 |
+
 
 | **RI–004**               | **Gestión de programación de servicios** |
 |--------------------------|------------------------------------------|
@@ -98,6 +100,7 @@
 | **Estado**             | Aprobado                                              |
 | **Estabilidad**        | Alta                                                  |
 | **Comentarios**        | Este caso de uso es fundamental para la funcionalidad del sistema y debe mantenerse actualizado según los cambios en el catálogo de servicios. |
+
 
 | **ID**                 | RF–002                                                |
 |------------------------|-------------------------------------------------------|
@@ -211,6 +214,7 @@ IMAGEN
 | **Descripción**   | Este actor representa a un usuario que solicita servicios ofrecidos en la plataforma |
 | **Comentarios**   | Usuario que utiliza la plataforma para solicitar distintos servicios como plomería, jardinería, reparaciones, etc. |
 
+
 | **ID**            | ACT–002                            |
 |-------------------|------------------------------------|
 | **Nombre**        | Prestador de servicios             |
@@ -219,6 +223,7 @@ IMAGEN
 | **Fuentes**       | Documentación del proyecto         |
 | **Descripción**   | Este actor representa a un usuario que ofrece servicios en la plataforma |
 | **Comentarios**   | Prestador registrado y verificado para ofrecer servicios a otros usuarios, cumpliendo con los requisitos establecidos. |
+
 
 | **ID**            | ACT–003                            |
 |-------------------|------------------------------------|
@@ -233,7 +238,7 @@ IMAGEN
 
 ###  2.3.  Casos de uso del sistema
 
-
+IMAGEN
 
 
 ###  3.  Requisitos no funcionales
