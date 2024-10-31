@@ -1,22 +1,69 @@
 
 ## 1.  Requisitos de almacenamiento de información
 
-| **ID**                          | **Plataforma de Intercambio de Servicios Locales**                                                                                                                                                            |
-|---------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Identificador y nombre descriptivo** | RI–02 Plataforma de Intercambio de Servicios Locales                                                                                                                                                        |
-| **Versión**                     | 1.0 (2024-10-22)                                                                                                                                                                                                   |
-| **Autores**                     | • Ana Kimberly (Estudiante) • Ameli (Estudiante) • Vanessa (Estudiante)                                                                                                                                                           |
-| **Fuentes**                     | • Investigación de necesidades locales (Organización de investigación)                                                                                                                                               |
-| **Objetivos asociados**         | • OBJ–02 Facilitar el intercambio de servicios locales entre usuarios mediante un sistema de emparejamiento basado en habilidades y necesidades                                                                   |
-| **Descripción**                 | El sistema deberá almacenar información relevante para facilitar el intercambio de servicios locales entre usuarios utilizando un sistema de emparejamiento basado en habilidades y necesidades específicas.        |
-| **Datos específicos**           | • Registro de usuarios con habilidades y necesidades específicas<br>• Registro y validación de criptomonedas ganadas por ofrecer servicios<br>• Sistema de emparejamiento inteligente por proximidad                  |
-| **Intervalo temporal**          | Sólo presente                                                                                                                                                                                                       |
-| **Requisitos asociados**        | • R2–01 Intercambio de criptomonedas entre usuarios para solicitar servicios                                                                                                                                        |
-| **Importancia**                 | Alta                                                                                                                                                                                                                |
-| **Urgencia**                    | Alta                                                                                                                                                                                                                |
-| **Estado**                      | En planificación                                                                                                                                                                                                    |
-| **Estabilidad**                 | Moderada                                                                                                                                                                                                            |
-| **Comentarios**                 | Ninguno                                                                                                                                                                                                             |
+| **RI–001**               | **Gestión de servicios ofrecidos** |
+|--------------------------|-------------------------------------|
+| **Versión**              | 1.0 (31/10/2024)                   |
+| **Autores**              | Autor del documento (<Organización>)|
+| **Fuentes**              | Fuente original (<Organización de la fuente>) |
+| **Objetivos asociados**  | OBJ–01                              |
+| **Requisitos asociados** | Ninguno                             |
+| **Descripción**          | El sistema deberá almacenar la información correspondiente a los servicios ofrecidos (plomería, jardinería, etc.). |
+| **Datos específicos**    | - Descripción del servicio<br>- Requisitos del servicio<br>- Horario de disponibilidad<br>- Precio |
+| **Intervalo temporal**   | Pasado y presente                  |
+| **Importancia**          | Alta                                |
+| **Urgencia**             | Media                               |
+| **Estado**               | En desarrollo                       |
+| **Estabilidad**          | Alta                                |
+| **Comentarios**          | Ninguno                             |
+
+| **RI–002**               | **Gestión de usuarios prestadores de servicios** |
+|--------------------------|--------------------------------------------------|
+| **Versión**              | 1.0 (31/10/2024)                                 |
+| **Autores**              | Autor del documento (<Organización>)              |
+| **Fuentes**              | Fuente original (<Organización de la fuente>)     |
+| **Objetivos asociados**  | OBJ–02                                            |
+| **Requisitos asociados** | Ninguno                                           |
+| **Descripción**          | El sistema deberá almacenar información sobre los prestadores de servicios registrados, incluyendo sus verificaciones y requisitos cumplidos. |
+| **Datos específicos**    | - Nombre del prestador<br>- Verificación del perfil<br>- Experiencia<br>- Calificación promedio |
+| **Intervalo temporal**   | Solo presente                                    |
+| **Importancia**          | Alta                                             |
+| **Urgencia**             | Alta                                             |
+| **Estado**               | En desarrollo                                    |
+| **Estabilidad**          | Alta                                             |
+| **Comentarios**          | Ninguno                                          |
+
+| **RI–003**               | **Gestión de solicitudes de servicios** |
+|--------------------------|-----------------------------------------|
+| **Versión**              | 1.0 (31/10/2024)                       |
+| **Autores**              | Autor del documento (<Organización>)    |
+| **Fuentes**              | Fuente original (<Organización de la fuente>) |
+| **Objetivos asociados**  | OBJ–03                                  |
+| **Requisitos asociados** | Ninguno                                 |
+| **Descripción**          | El sistema deberá almacenar la información de solicitudes de servicios realizadas por los usuarios. |
+| **Datos específicos**    | - ID de solicitud<br>- Tipo de servicio<br>- Fecha y hora de solicitud<br>- Usuario solicitante |
+| **Intervalo temporal**   | Solo presente                           |
+| **Importancia**          | Alta                                    |
+| **Urgencia**             | Alta                                    |
+| **Estado**               | En desarrollo                           |
+| **Estabilidad**          | Alta                                    |
+| **Comentarios**          | Ninguno                                 |
+
+| **RI–004**               | **Gestión de programación de servicios** |
+|--------------------------|------------------------------------------|
+| **Versión**              | 1.0 (31/10/2024)                        |
+| **Autores**              | Autor del documento (<Organización>)     |
+| **Fuentes**              | Fuente original (<Organización de la fuente>) |
+| **Objetivos asociados**  | OBJ–04                                   |
+| **Requisitos asociados** | Ninguno                                  |
+| **Descripción**          | El sistema deberá almacenar la información relacionada con la programación de servicios. |
+| **Datos específicos**    | - ID del servicio<br>- Fecha y hora programada<br>- Ubicación<br>- Confirmación del prestador |
+| **Intervalo temporal**   | Solo presente                            |
+| **Importancia**          | Media                                    |
+| **Urgencia**             | Media                                    |
+| **Estado**               | En desarrollo                            |
+| **Estabilidad**          | Alta                                     |
+| **Comentarios**          | Ninguno                                  |
 
 
 ## 2.  Requisitos funcionales
@@ -38,19 +85,7 @@
 
 
 ###  2.3.  Casos de uso del sistema
-| CUS              | PASO | ACCIÓN                                                                                             |
-|------------------|------|----------------------------------------------------------------------------------------------------|
-| SECUENCIA NORMAL | 1    | La plataforma solicitará su contraseña para accesar                                               |
-|                  | 2    | Se comprobará que los datos sean correctos                                                        |
-|                  | 3    | Solo tendrá 3 intentos para poder colocar la información en dado caso de que falle                 |
-|                  | 4    | De lo contrario, se le permitirá ingresar a la plataforma                                         |
-| EXCEPCIONES      | PASO | ACCIÓN                                                                                             |
-|                  | 3    | Si llega a fallar los 3 intentos, se le bloqueará la plataforma y tendrá que solicitar un cambio de contraseña |
+
 
 
 ##  3.  Requisitos no funcionales
-| RNF   | RNF01 REQUISITOS NO FUNCIONALES                                                                                           |
-|-------|---------------------------------------------------------------------------------------------------------------------------|
-| Descripción | La plataforma será intuitiva para usuarios, con un interfaz amigable, accesible y de fácil navegación.               |
-| Estabilidad | Media                                                                                                               |
-| Comentarios | Existen muchos requisitos, por lo tanto siempre serán las ideas de como debe funcionar y no que debe hacer.         |
