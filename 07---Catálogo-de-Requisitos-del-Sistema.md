@@ -4,8 +4,8 @@
 | **RI–001**               | **Gestión de servicios ofrecidos** |
 |--------------------------|-------------------------------------|
 | **Versión**              | 1.0 (31/10/2024)                   |
-| **Autores**              | Autor del documento (<Organización>)|
-| **Fuentes**              | Fuente original (<Organización de la fuente>) |
+| **Autores**              | Ana Kimberly |
+| **Fuentes**              | Investigación académica |
 | **Objetivos asociados**  | OBJ–01                              |
 | **Requisitos asociados** | Ninguno                             |
 | **Descripción**          | El sistema deberá almacenar la información correspondiente a los servicios ofrecidos (plomería, jardinería, etc.). |
@@ -20,8 +20,8 @@
 | **RI–002**               | **Gestión de usuarios prestadores de servicios** |
 |--------------------------|--------------------------------------------------|
 | **Versión**              | 1.0 (31/10/2024)                                 |
-| **Autores**              | Autor del documento (<Organización>)              |
-| **Fuentes**              | Fuente original (<Organización de la fuente>)     |
+| **Autores**              | Ameli Reyes  |
+| **Fuentes**              | Investigación académica |
 | **Objetivos asociados**  | OBJ–02                                            |
 | **Requisitos asociados** | Ninguno                                           |
 | **Descripción**          | El sistema deberá almacenar información sobre los prestadores de servicios registrados, incluyendo sus verificaciones y requisitos cumplidos. |
@@ -36,8 +36,8 @@
 | **RI–003**               | **Gestión de solicitudes de servicios** |
 |--------------------------|-----------------------------------------|
 | **Versión**              | 1.0 (31/10/2024)                       |
-| **Autores**              | Autor del documento (<Organización>)    |
-| **Fuentes**              | Fuente original (<Organización de la fuente>) |
+| **Autores**              | Vanessa |
+| **Fuentes**              | Investigación académica |
 | **Objetivos asociados**  | OBJ–03                                  |
 | **Requisitos asociados** | Ninguno                                 |
 | **Descripción**          | El sistema deberá almacenar la información de solicitudes de servicios realizadas por los usuarios. |
@@ -52,8 +52,8 @@
 | **RI–004**               | **Gestión de programación de servicios** |
 |--------------------------|------------------------------------------|
 | **Versión**              | 1.0 (31/10/2024)                        |
-| **Autores**              | Autor del documento (<Organización>)     |
-| **Fuentes**              | Fuente original (<Organización de la fuente>) |
+| **Autores**              | Ameli Reyes   |
+| **Fuentes**              | Investigación académica |
 | **Objetivos asociados**  | OBJ–04                                   |
 | **Requisitos asociados** | Ninguno                                  |
 | **Descripción**          | El sistema deberá almacenar la información relacionada con la programación de servicios. |
@@ -68,24 +68,256 @@
 
 ## 2.  Requisitos funcionales
 
+| **ID**                 | RF–001                                                |
+|------------------------|-------------------------------------------------------|
+| **Nombre**             | Solicitar servicio                                    |
+| **Versión**            | 1.0 (31/10/2024)                                      |
+| **Autores**            | Ana Kimberly                                          |
+| **Fuentes**            | Documentación del proyecto                            |
+| **Objetivos asociados**| • OBJ–03 Gestionar las solicitudes de servicios       |
+| **Requisitos asociados**| • RX–001 Registro de usuarios                        |
+| **Descripción**        | El sistema deberá comportarse tal como se describe en el siguiente caso de uso: Solicitar servicio, cuando un usuario registrado desee contratar un servicio. |
+| **Precondición**       | El usuario debe estar registrado y autenticado en la plataforma. |
+| **Secuencia normal**   |                                                       |
+| Paso                   | Acción                                                |
+| p1                     | El usuario selecciona el servicio deseado de la lista de servicios disponibles. |
+| p2                     | El sistema muestra los detalles del servicio y las opciones de contratación. |
+| p3                     | El usuario confirma la solicitud del servicio.        |
+| p4                     | El sistema registra la solicitud y envía una notificación al prestador del servicio. |
+| **Postcondición**      | La solicitud de servicio queda registrada en el sistema y se notifica al prestador de servicio. |
+| **Excepciones**        |                                                       |
+| Paso                   | Acción                                                |
+| pi                     | Si el usuario no está autenticado, el sistema le solicita iniciar sesión antes de continuar. |
+| pj                     | Si el servicio no está disponible, el sistema muestra un mensaje de indisponibilidad. |
+| **Rendimiento**        |                                                       |
+| Paso                   | Cota de tiempo                                        |
+| q1                     | La respuesta del sistema al mostrar detalles debe ser en menos de 2 segundos. |
+| **Frecuencia esperada**| 50 veces / día                                        |
+| **Importancia**        | Alta                                                  |
+| **Urgencia**           | Media                                                 |
+| **Estado**             | Aprobado                                              |
+| **Estabilidad**        | Alta                                                  |
+| **Comentarios**        | Este caso de uso es fundamental para la funcionalidad del sistema y debe mantenerse actualizado según los cambios en el catálogo de servicios. |
+
+| **ID**                 | RF–002                                                |
+|------------------------|-------------------------------------------------------|
+| **Nombre**             | Registro de usuarios                                  |
+| **Versión**            | 1.0 (31/10/2024)                                      |
+| **Autores**            | Ameli Reyes                                           |
+| **Fuentes**            | Documentación del proyecto                            |
+| **Objetivos asociados**| • OBJ–02 Gestionar a los usuarios prestadores de servicios |
+| **Requisitos asociados**| • RX–002 Verificación de usuarios                    |
+| **Descripción**        | El sistema debe permitir que nuevos usuarios se registren proporcionando información personal y de contacto para acceder a la plataforma. |
+| **Precondición**       | El usuario debe proporcionar información válida de contacto y aceptar los términos de servicio. |
+| **Secuencia normal**   |                                                       |
+| Paso                   | Acción                                                |
+| p1                     | El usuario accede a la página de registro.            |
+| p2                     | El sistema presenta un formulario de registro con los campos requeridos. |
+| p3                     | El usuario completa el formulario y envía la información. |
+| p4                     | El sistema verifica la información y registra al usuario. |
+| **Postcondición**      | El usuario queda registrado en el sistema y puede acceder a su cuenta. |
+| **Excepciones**        |                                                       |
+| Paso                   | Acción                                                |
+| pi                     | Si el usuario no completa todos los campos, el sistema muestra un mensaje de error. |
+| pj                     | Si el correo electrónico ya está en uso, el sistema solicita un correo alternativo. |
+| **Rendimiento**        |                                                       |
+| Paso                   | Cota de tiempo                                        |
+| q1                     | La respuesta del sistema tras enviar el formulario debe ser en menos de 3 segundos. |
+| **Frecuencia esperada**| 20 veces / día                                        |
+| **Importancia**        | Alta                                                  |
+| **Urgencia**           | Alta                                                  |
+| **Estado**             | Aprobado                                              |
+| **Estabilidad**        | Alta                                                  |
+| **Comentarios**        | Este caso de uso es esencial para la funcionalidad del sistema y la captación de nuevos usuarios. |
+
+
+| **ID**                 | RF–003                                                |
+|------------------------|-------------------------------------------------------|
+| **Nombre**             | Verificación de usuarios                              |
+| **Versión**            | 1.0 (31/10/2024)                                      |
+| **Autores**            | Vanessa                                               |
+| **Fuentes**            | Documentación del proyecto                            |
+| **Objetivos asociados**| • OBJ–02 Gestionar a los usuarios prestadores de servicios |
+| **Requisitos asociados**| • RX–003 Autenticación                               |
+| **Descripción**        | El sistema debe verificar a los usuarios mediante la validación de su identidad y la revisión de sus credenciales. |
+| **Precondición**       | El usuario debe estar registrado y haber proporcionado la documentación requerida. |
+| **Secuencia normal**   |                                                       |
+| Paso                   | Acción                                                |
+| p1                     | El sistema envía una solicitud de verificación al usuario. |
+| p2                     | El usuario proporciona los documentos requeridos.     |
+| p3                     | El sistema revisa y valida la autenticidad de los documentos. |
+| p4                     | El sistema aprueba o rechaza la verificación.         |
+| **Postcondición**      | El usuario queda verificado y puede ofrecer servicios en la plataforma. |
+| **Excepciones**        |                                                       |
+| Paso                   | Acción                                                |
+| pi                     | Si los documentos no son válidos, el sistema rechaza la verificación y solicita nuevos documentos. |
+| pj                     | Si el sistema no puede verificar los documentos, se envía una notificación para revisión manual. |
+| **Rendimiento**        |                                                       |
+| Paso                   | Cota de tiempo                                        |
+| q1                     | La verificación automática debe completarse en menos de 10 segundos. |
+| **Frecuencia esperada**| 10 veces / semana                                     |
+| **Importancia**        | Media                                                 |
+| **Urgencia**           | Alta                                                  |
+| **Estado**             | Aprobado                                              |
+| **Estabilidad**        | Alta                                                  |
+| **Comentarios**        | La verificación es importante para mantener la calidad y confianza en la plataforma. |
+
+
+| **ID**                 | RF–004                                                |
+|------------------------|-------------------------------------------------------|
+| **Nombre**             | Calificación de servicios                             |
+| **Versión**            | 1.0 (31/10/2024)                                      |
+| **Autores**            | Ameli Reyes                                           |
+| **Fuentes**            | Documentación del proyecto                            |
+| **Objetivos asociados**| • OBJ–01 Gestionar los servicios ofrecidos por los usuarios |
+| **Requisitos asociados**| • RX–004 Solicitud de servicio                       |
+| **Descripción**        | El sistema debe permitir que los usuarios califiquen los servicios que han recibido, proporcionando una puntuación y comentarios. |
+| **Precondición**       | El usuario debe haber completado la transacción de servicio para poder calificarlo. |
+| **Secuencia normal**   |                                                       |
+| Paso                   | Acción                                                |
+| p1                     | El usuario accede a la sección de calificación en su cuenta. |
+| p2                     | El sistema presenta un formulario para calificar el servicio y añadir comentarios. |
+| p3                     | El usuario completa y envía la calificación.          |
+| p4                     | El sistema registra la calificación y la asocia con el perfil del prestador de servicios. |
+| **Postcondición**      | La calificación queda registrada y es visible en el perfil del prestador. |
+| **Excepciones**        |                                                       |
+| Paso                   | Acción                                                |
+| pi                     | Si el usuario no completa la calificación, el sistema le recuerda que puede completarla más tarde. |
+| pj                     | Si ocurre un error al registrar la calificación, el sistema solicita intentar más tarde. |
+| **Rendimiento**        |                                                       |
+| Paso                   | Cota de tiempo                                        |
+| q1                     | La respuesta del sistema al enviar la calificación debe ser en menos de 2 segundos. |
+| **Frecuencia esperada**| 30 veces / día                                        |
+| **Importancia**        | Alta                                                  |
+| **Urgencia**           | Media                                                 |
+| **Estado**             | Aprobado                                              |
+| **Estabilidad**        | Alta                                                  |
+| **Comentarios**        | Este caso de uso es fundamental para retroalimentar a los prestadores de servicios y mejorar la experiencia del usuario. |
+
+
 
 ###  2.1.  Diagramas de casos de uso
-| DCU  | DCU01 CASOS DE USO |
-|------|---------------------|
-| **Descripción** | La plataforma primero solicitará los datos personales del usuario, las habilidades que tienen y el servicio o servicios que está dispuesto a intercambiar. Después, se le creará un perfil con dichos datos, donde los demás usuarios podrán ver su curriculum y así poder intercambiar dichos servicios. |
-| **Estabilidad** | Alta |
-| **Comentarios** | Esto es de suma importancia, ya que estos datos serán los principales aspectos para poder hacer funcionar la plataforma. |
+ 
+IMAGEN 
 
 
 ###  2.2.  Definición de actores
-| ACT | ACT01 ACTORES |
-| --- | -------------- |
-| **Descripción** | Los usuarios serán la principal pieza para el funcionamiento de la plataforma, ya que ellos darán la funcionalidad para dicha plataforma. |
-| **Comentarios** | Ninguno |
+| **ID**            | ACT–001                            |
+|-------------------|------------------------------------|
+| **Nombre**        | Usuario solicitante                |
+| **Versión**       | 1.0 (31/10/2024)                   |
+| **Autores**       | Ana Kimberly (Institución educativa) |
+| **Fuentes**       | Documentación del proyecto         |
+| **Descripción**   | Este actor representa a un usuario que solicita servicios ofrecidos en la plataforma |
+| **Comentarios**   | Usuario que utiliza la plataforma para solicitar distintos servicios como plomería, jardinería, reparaciones, etc. |
+
+| **ID**            | ACT–002                            |
+|-------------------|------------------------------------|
+| **Nombre**        | Prestador de servicios             |
+| **Versión**       | 1.0 (31/10/2024)                   |
+| **Autores**       | Ameli Reyes (Institución educativa) |
+| **Fuentes**       | Documentación del proyecto         |
+| **Descripción**   | Este actor representa a un usuario que ofrece servicios en la plataforma |
+| **Comentarios**   | Prestador registrado y verificado para ofrecer servicios a otros usuarios, cumpliendo con los requisitos establecidos. |
+
+| **ID**            | ACT–003                            |
+|-------------------|------------------------------------|
+| **Nombre**        | Administrador del sistema          |
+| **Versión**       | 1.0 (31/10/2024)                   |
+| **Autores**       |  Vanessa |
+| **Fuentes**       | Documentación del proyecto         |
+| **Descripción**   | Este actor representa al administrador que gestiona y supervisa la plataforma |
+| **Comentarios**   | Responsable de la gestión de usuarios, servicios y resolución de disputas en el sistema. |
+
 
 
 ###  2.3.  Casos de uso del sistema
 
 
 
-##  3.  Requisitos no funcionales
+
+###  3.  Requisitos no funcionales
+
+
+| **RNF–001 **           | Seguridad de la información                          |
+|------------------------|------------------------------------------------------|
+| **Versión**            | 1.0 (31/10/2024)                                     |
+| **Autores**            | Ana Kimberly                                         |
+| **Fuentes**            | Documentación de seguridad, estándares ISO/IEC 27001 |
+| **Objetivos asociados**| • OBJ–02 Gestionar a los usuarios prestadores de servicios |
+| **Descripción**        | El sistema debe asegurar la protección de los datos personales y de contacto de los usuarios frente a accesos no autorizados. |
+| **Criterios de aceptación** | La plataforma debe cumplir con estándares de seguridad, cifrado de datos personales y autenticación de dos factores. |
+| **Frecuencia esperada**| Permanente                                           |
+| **Importancia**        | Crítica                                              |
+| **Urgencia**           | Alta                                                 |
+| **Estado**             | En desarrollo                                        |
+| **Estabilidad**        | Alta                                                 |
+| **Comentarios**        | Requiere revisión periódica para garantizar el cumplimiento de los estándares de seguridad más recientes. |
+
+
+| **ID**                 | RNF–002                                              |
+|------------------------|------------------------------------------------------|
+| **Nombre**             | Rendimiento y tiempo de respuesta                    |
+| **Versión**            | 1.0 (31/10/2024)                                     |
+| **Autores**            | Ameli Reyes                                          |
+| **Fuentes**            | Documentación de rendimiento                         |
+| **Objetivos asociados**| • OBJ–03 Gestionar las solicitudes de servicios      |
+| **Descripción**        | El sistema debe garantizar que el tiempo de respuesta promedio en las operaciones clave sea menor a 3 segundos. |
+| **Criterios de aceptación** | La plataforma debe poder soportar 1,000 usuarios concurrentes sin degradación significativa en el tiempo de respuesta. |
+| **Frecuencia esperada**| Permanente                                           |
+| **Importancia**        | Alta                                                 |
+| **Urgencia**           | Media                                                |
+| **Estado**             | Aprobado                                             |
+| **Estabilidad**        | Alta                                                 |
+| **Comentarios**        | Se deben realizar pruebas de rendimiento cada trimestre. |
+
+
+| **ID**                 | RNF–003                                              |
+|------------------------|------------------------------------------------------|
+| **Nombre**             | Escalabilidad                                        |
+| **Versión**            | 1.0 (31/10/2024)                                     |
+| **Autores**            | Vanessa                                              |
+| **Fuentes**            | Buenas prácticas de desarrollo escalable             |
+| **Objetivos asociados**| • OBJ–01 Gestionar los servicios ofrecidos por los usuarios |
+| **Descripción**        | El sistema debe ser capaz de escalar vertical y horizontalmente para manejar un crecimiento en la cantidad de usuarios y datos. |
+| **Criterios de aceptación** | La plataforma debe soportar un incremento del 200% en la cantidad de usuarios activos en un período de 6 meses sin afectación en el rendimiento. |
+| **Frecuencia esperada**| Permanente                                           |
+| **Importancia**        | Media                                                |
+| **Urgencia**           | Media                                                |
+| **Estado**             | En desarrollo                                        |
+| **Estabilidad**        | Media                                                |
+| **Comentarios**        | Es necesario revisar la arquitectura y realizar pruebas de carga cada semestre. |
+
+
+| **ID**                 | RNF–004                                              |
+|------------------------|------------------------------------------------------|
+| **Nombre**             | Usabilidad                                           |
+| **Versión**            | 1.0 (31/10/2024)                                     |
+| **Autores**            | Ameli Reyes                                          |
+| **Fuentes**            | Estándares de usabilidad (ISO 9241)                  |
+| **Objetivos asociados**| • OBJ–03 Gestionar las solicitudes de servicios      |
+| **Descripción**        | El sistema debe ser intuitivo y fácil de usar, permitiendo a los usuarios completar tareas en menos de 5 minutos sin ayuda externa. |
+| **Criterios de aceptación** | Los usuarios deben poder navegar y realizar solicitudes de servicio con un mínimo de errores y consultas de ayuda. |
+| **Frecuencia esperada**| Permanente                                           |
+| **Importancia**        | Alta                                                 |
+| **Urgencia**           | Alta                                                 |
+| **Estado**             | Aprobado                                             |
+| **Estabilidad**        | Alta                                                 |
+| **Comentarios**        | Se realizarán pruebas de usabilidad dos veces al año para mejorar la experiencia del usuario. |
+
+
+| **ID**                 | RNF–005                                              |
+|------------------------|------------------------------------------------------|
+| **Nombre**             | Disponibilidad                                       |
+| **Versión**            | 1.0 (31/10/2024)                                     |
+| **Autores**            | Ana Kimberly                                         |
+| **Fuentes**            | Documentación de disponibilidad y tiempo activo      |
+| **Objetivos asociados**| • OBJ–01 Gestionar los servicios ofrecidos por los usuarios |
+| **Descripción**        | El sistema debe estar disponible al 99.9% del tiempo durante cada mes para asegurar que los usuarios puedan acceder a los servicios en cualquier momento. |
+| **Criterios de aceptación** | El sistema debe contar con infraestructura de redundancia y un plan de recuperación ante fallos. |
+| **Frecuencia esperada**| Permanente                                           |
+| **Importancia**        | Crítica                                              |
+| **Urgencia**           | Alta                                                 |
+| **Estado**             | En desarrollo                                        |
+| **Estabilidad**        | Alta                                                 |
+| **Comentarios**        | La disponibilidad debe ser monitoreada en tiempo real para evitar interrupciones en el servicio. |
