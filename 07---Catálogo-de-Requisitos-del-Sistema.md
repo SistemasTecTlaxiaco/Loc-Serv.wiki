@@ -70,9 +70,8 @@
 
 ## 2.  Requisitos funcionales
 
-| **ID**                 | RF–001                                                |
+| **RF–001 **            | Solicitar servicio                                    |
 |------------------------|-------------------------------------------------------|
-| **Nombre**             | Solicitar servicio                                    |
 | **Versión**            | 1.0 (31/10/2024)                                      |
 | **Autores**            | Ana Kimberly                                          |
 | **Fuentes**            | Documentación del proyecto                            |
@@ -102,9 +101,8 @@
 | **Comentarios**        | Este caso de uso es fundamental para la funcionalidad del sistema y debe mantenerse actualizado según los cambios en el catálogo de servicios. |
 
 
-| **ID**                 | RF–002                                                |
+| **RF–002**             | Registro de usuarios                              |
 |------------------------|-------------------------------------------------------|
-| **Nombre**             | Registro de usuarios                                  |
 | **Versión**            | 1.0 (31/10/2024)                                      |
 | **Autores**            | Ameli Reyes                                           |
 | **Fuentes**            | Documentación del proyecto                            |
@@ -134,9 +132,8 @@
 | **Comentarios**        | Este caso de uso es esencial para la funcionalidad del sistema y la captación de nuevos usuarios. |
 
 
-| **ID**                 | RF–003                                                |
+| **RF–003  **           | Verificación de usuarios                              |
 |------------------------|-------------------------------------------------------|
-| **Nombre**             | Verificación de usuarios                              |
 | **Versión**            | 1.0 (31/10/2024)                                      |
 | **Autores**            | Vanessa                                               |
 | **Fuentes**            | Documentación del proyecto                            |
@@ -166,9 +163,8 @@
 | **Comentarios**        | La verificación es importante para mantener la calidad y confianza en la plataforma. |
 
 
-| **ID**                 | RF–004                                                |
+| **RF–004**             | Calificación de servicios                         |
 |------------------------|-------------------------------------------------------|
-| **Nombre**             | Calificación de servicios                             |
 | **Versión**            | 1.0 (31/10/2024)                                      |
 | **Autores**            | Ameli Reyes                                           |
 | **Fuentes**            | Documentación del proyecto                            |
@@ -205,9 +201,8 @@ IMAGEN
 
 
 ###  2.2.  Definición de actores
-| **ID**            | ACT–001                            |
+| **ACT–001**       | Usuario solicitante                |
 |-------------------|------------------------------------|
-| **Nombre**        | Usuario solicitante                |
 | **Versión**       | 1.0 (31/10/2024)                   |
 | **Autores**       | Ana Kimberly (Institución educativa) |
 | **Fuentes**       | Documentación del proyecto         |
@@ -215,9 +210,8 @@ IMAGEN
 | **Comentarios**   | Usuario que utiliza la plataforma para solicitar distintos servicios como plomería, jardinería, reparaciones, etc. |
 
 
-| **ID**            | ACT–002                            |
+| **ACT–002**       | Prestador de servicios             |
 |-------------------|------------------------------------|
-| **Nombre**        | Prestador de servicios             |
 | **Versión**       | 1.0 (31/10/2024)                   |
 | **Autores**       | Ameli Reyes (Institución educativa) |
 | **Fuentes**       | Documentación del proyecto         |
@@ -225,9 +219,8 @@ IMAGEN
 | **Comentarios**   | Prestador registrado y verificado para ofrecer servicios a otros usuarios, cumpliendo con los requisitos establecidos. |
 
 
-| **ID**            | ACT–003                            |
+| **ACT–003 **      | Administrador del sistema          |
 |-------------------|------------------------------------|
-| **Nombre**        | Administrador del sistema          |
 | **Versión**       | 1.0 (31/10/2024)                   |
 | **Autores**       |  Vanessa |
 | **Fuentes**       | Documentación del proyecto         |
