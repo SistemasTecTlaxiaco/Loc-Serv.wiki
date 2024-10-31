@@ -1,2 +1,2 @@
- [Imagen 1: 2.1. Diagramas de casos de uso](07---Catálogo-de-Requisitos-del-Sistema)
- [Imagen 2: 2.3. Casos de uso del sistema](07---Catálogo-de-Requisitos-del-Sistema)
+1. [Imagen 1: 2.1. Diagramas de casos de uso](07---Catálogo-de-Requisitos-del-Sistema)
+2. [Imagen 2: 2.3. Casos de uso del sistema](07---Catálogo-de-Requisitos-del-Sistema)
