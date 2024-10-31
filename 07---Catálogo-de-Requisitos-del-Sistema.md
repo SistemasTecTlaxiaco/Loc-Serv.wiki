@@ -255,9 +255,8 @@ IMAGEN
 | **Comentarios**        | Requiere revisión periódica para garantizar el cumplimiento de los estándares de seguridad más recientes. |
 
 
-| **ID**                 | RNF–002                                              |
+| **RNF–002**            | Rendimiento y tiempo de respuesta                   |
 |------------------------|------------------------------------------------------|
-| **Nombre**             | Rendimiento y tiempo de respuesta                    |
 | **Versión**            | 1.0 (31/10/2024)                                     |
 | **Autores**            | Ameli Reyes                                          |
 | **Fuentes**            | Documentación de rendimiento                         |
@@ -272,9 +271,8 @@ IMAGEN
 | **Comentarios**        | Se deben realizar pruebas de rendimiento cada trimestre. |
 
 
-| **ID**                 | RNF–003                                              |
+| **RNF–003**            | Escalabilidad                                        |
 |------------------------|------------------------------------------------------|
-| **Nombre**             | Escalabilidad                                        |
 | **Versión**            | 1.0 (31/10/2024)                                     |
 | **Autores**            | Vanessa                                              |
 | **Fuentes**            | Buenas prácticas de desarrollo escalable             |
@@ -289,9 +287,8 @@ IMAGEN
 | **Comentarios**        | Es necesario revisar la arquitectura y realizar pruebas de carga cada semestre. |
 
 
-| **ID**                 | RNF–004                                              |
+| **RNF–004 **           | Usabilidad                                           |
 |------------------------|------------------------------------------------------|
-| **Nombre**             | Usabilidad                                           |
 | **Versión**            | 1.0 (31/10/2024)                                     |
 | **Autores**            | Ameli Reyes                                          |
 | **Fuentes**            | Estándares de usabilidad (ISO 9241)                  |
@@ -306,9 +303,8 @@ IMAGEN
 | **Comentarios**        | Se realizarán pruebas de usabilidad dos veces al año para mejorar la experiencia del usuario. |
 
 
-| **ID**                 | RNF–005                                              |
+| **RNF–005**            | Disponibilidad                                       |
 |------------------------|------------------------------------------------------|
-| **Nombre**             | Disponibilidad                                       |
 | **Versión**            | 1.0 (31/10/2024)                                     |
 | **Autores**            | Ana Kimberly                                         |
 | **Fuentes**            | Documentación de disponibilidad y tiempo activo      |
