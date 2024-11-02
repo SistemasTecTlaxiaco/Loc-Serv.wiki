@@ -230,11 +230,6 @@
 
 
 
-###  2.3.  Casos de uso del sistema
-
-IMAGEN
-
-
 ###  3.  Requisitos no funcionales
 
 
