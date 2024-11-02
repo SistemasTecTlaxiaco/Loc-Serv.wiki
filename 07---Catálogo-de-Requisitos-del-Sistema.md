@@ -197,7 +197,8 @@
 
 ###  2.1.  Diagramas de casos de uso
  
-IMAGEN 
+![image](https://github.com/user-attachments/assets/f741d458-3ca1-4532-94a3-acf0ab289c03)
+
 
 
 ###  2.2.  Definición de actores
