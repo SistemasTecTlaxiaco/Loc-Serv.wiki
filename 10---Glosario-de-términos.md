@@ -1,4 +1,4 @@
-Glosario de términos
+
 # Glosario de Términos
 
 | **Término**              | **Definición**                                                                                                                                          |
