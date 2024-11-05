@@ -70,7 +70,7 @@
 
 ## 2.  Requisitos funcionales
 
-| **RF–001 **            | Solicitar servicio                                    |
+| **RF–001**            | Solicitar servicio                                    |
 |------------------------|-------------------------------------------------------|
 | **Versión**            | 1.0 (31/10/2024)                                      |
 | **Autores**            | Ana Kimberly                                          |
@@ -132,7 +132,7 @@
 | **Comentarios**        | Este caso de uso es esencial para la funcionalidad del sistema y la captación de nuevos usuarios. |
 
 
-| **RF–003  **           | Verificación de usuarios                              |
+| **RF–003**           | Verificación de usuarios                              |
 |------------------------|-------------------------------------------------------|
 | **Versión**            | 1.0 (31/10/2024)                                      |
 | **Autores**            | Vanessa                                               |
