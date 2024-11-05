@@ -1,5 +1,5 @@
-| ALUMNA                     | NUMERO DE CONTROL                                                                                                        |
+| PARTICIPANTES                    | ROLES                                                                                                        |
 |------------------------------|---------------------------------------------------------------------------------------------------------------------|
-| Ameli Reyes Hernández | 22620050   |
-| Ana Kimberly Hernández Pérez   | 22620053 |
-| Vanessa Cruz Ortiz  | 22620060 |
+| Ameli Reyes Hernández | Gestion de usuarios prestadores de servicios y Gestion de programacion de servicios  |
+| Ana Kimberly Hernández Pérez   | Gestion de servicios ofrecidos |
+| Vanessa Cruz Ortiz  |Gestion de solicitudes de servicios  |
