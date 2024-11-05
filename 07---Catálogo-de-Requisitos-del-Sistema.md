@@ -285,7 +285,8 @@ Caso de Uso: Calificación de Servicios
 
 ###  2.2.  Diagramas de casos de uso
  
-![image](https://github.com/user-attachments/assets/f741d458-3ca1-4532-94a3-acf0ab289c03)
+![image](https://github.com/user-attachments/assets/19fda96c-3d02-45ff-b149-92dda447138a)
+
 
 
 
