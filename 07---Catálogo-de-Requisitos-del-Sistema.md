@@ -228,7 +228,7 @@
 | **Descripción**   | Este actor representa al administrador que gestiona y supervisa la plataforma |
 | **Comentarios**   | Responsable de la gestión de usuarios, servicios y resolución de disputas en el sistema. |
 
-###  2.3.  Diagramas de casos de uso
+###  2.3.  Casos de uso del Sistema
 
  Caso de Uso: Solicitar Servicio
 
