@@ -194,41 +194,7 @@
 | **Comentarios**        | Este caso de uso es fundamental para retroalimentar a los prestadores de servicios y mejorar la experiencia del usuario. |
 
 
-
-###  2.1.  Diagramas de casos de uso
- 
-![image](https://github.com/user-attachments/assets/f741d458-3ca1-4532-94a3-acf0ab289c03)
-
-
-
-###  2.2.  Definición de actores
-| **ACT–001**       | Usuario solicitante                |
-|-------------------|------------------------------------|
-| **Versión**       | 1.0 (31/10/2024)                   |
-| **Autores**       | Ana Kimberly (Institución educativa) |
-| **Fuentes**       | Documentación del proyecto         |
-| **Descripción**   | Este actor representa a un usuario que solicita servicios ofrecidos en la plataforma |
-| **Comentarios**   | Usuario que utiliza la plataforma para solicitar distintos servicios como plomería, jardinería, reparaciones, etc. |
-
-
-| **ACT–002**       | Prestador de servicios             |
-|-------------------|------------------------------------|
-| **Versión**       | 1.0 (31/10/2024)                   |
-| **Autores**       | Ameli Reyes (Institución educativa) |
-| **Fuentes**       | Documentación del proyecto         |
-| **Descripción**   | Este actor representa a un usuario que ofrece servicios en la plataforma |
-| **Comentarios**   | Prestador registrado y verificado para ofrecer servicios a otros usuarios, cumpliendo con los requisitos establecidos. |
-
-
-| **ACT–003 **      | Administrador del sistema          |
-|-------------------|------------------------------------|
-| **Versión**       | 1.0 (31/10/2024)                   |
-| **Autores**       |  Vanessa |
-| **Fuentes**       | Documentación del proyecto         |
-| **Descripción**   | Este actor representa al administrador que gestiona y supervisa la plataforma |
-| **Comentarios**   | Responsable de la gestión de usuarios, servicios y resolución de disputas en el sistema. |
-
-###  2.3.  Casos de uso del Sistema
+###  2.1.  Casos de uso del Sistema
 
  Caso de Uso: Solicitar Servicio
 
@@ -317,6 +283,38 @@ Caso de Uso: Calificación de Servicios
 | **Comentarios**         | Este caso de uso es fundamental para la retroalimentación de los prestadores y la mejora de la experiencia del usuario.                                                               |
 
 
+###  2.2.  Diagramas de casos de uso
+ 
+![image](https://github.com/user-attachments/assets/f741d458-3ca1-4532-94a3-acf0ab289c03)
+
+
+
+###  2.3.  Definición de actores
+| **ACT–001**       | Usuario solicitante                |
+|-------------------|------------------------------------|
+| **Versión**       | 1.0 (31/10/2024)                   |
+| **Autores**       | Ana Kimberly (Institución educativa) |
+| **Fuentes**       | Documentación del proyecto         |
+| **Descripción**   | Este actor representa a un usuario que solicita servicios ofrecidos en la plataforma |
+| **Comentarios**   | Usuario que utiliza la plataforma para solicitar distintos servicios como plomería, jardinería, reparaciones, etc. |
+
+
+| **ACT–002**       | Prestador de servicios             |
+|-------------------|------------------------------------|
+| **Versión**       | 1.0 (31/10/2024)                   |
+| **Autores**       | Ameli Reyes (Institución educativa) |
+| **Fuentes**       | Documentación del proyecto         |
+| **Descripción**   | Este actor representa a un usuario que ofrece servicios en la plataforma |
+| **Comentarios**   | Prestador registrado y verificado para ofrecer servicios a otros usuarios, cumpliendo con los requisitos establecidos. |
+
+
+| **ACT–003 **      | Administrador del sistema          |
+|-------------------|------------------------------------|
+| **Versión**       | 1.0 (31/10/2024)                   |
+| **Autores**       |  Vanessa |
+| **Fuentes**       | Documentación del proyecto         |
+| **Descripción**   | Este actor representa al administrador que gestiona y supervisa la plataforma |
+| **Comentarios**   | Responsable de la gestión de usuarios, servicios y resolución de disputas en el sistema. |
 
 
 ###  3.  Requisitos no funcionales
