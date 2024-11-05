@@ -4,7 +4,7 @@
 
 ## Documento de Requisitos del Sistema
 
-**Versión X.Y**  
+**Versión 1.0**  
 **Fecha _25 Octubre 2024_**
 
 Realizado por Loc-Serv  
