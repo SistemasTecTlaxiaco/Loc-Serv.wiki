@@ -228,6 +228,95 @@
 | **Descripción**   | Este actor representa al administrador que gestiona y supervisa la plataforma |
 | **Comentarios**   | Responsable de la gestión de usuarios, servicios y resolución de disputas en el sistema. |
 
+###  2.3.  Diagramas de casos de uso
+
+ Caso de Uso: Solicitar Servicio
+
+| **Campo**               | **Descripción**                                                                                                                                                                         |
+|-------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Identificador y Nombre** | CU–001 Solicitar Servicio                                                                                                                                                        |
+| **Versión**             | 1.0 (31/10/2024)                                                                                                                                                                      |
+| **Autores**             | Ana Kimberly                                                                                                                                                                          |
+| **Fuentes**             | Documentación del proyecto                                                                                                                                                            |
+| **Objetivos asociados** | • OBJ–03 Gestionar las solicitudes de servicios                                                                                                                                       |
+| **Requisitos asociados**| • RF–001 Solicitar servicio                                                                                                                                                           |
+| **Descripción**         | Este caso de uso describe el proceso por el cual un usuario registrado selecciona y solicita un servicio dentro de la plataforma.                                                    |
+| **Precondición**        | El usuario debe estar registrado y autenticado en la plataforma.                                                                                                                      |
+| **Secuencia**           | 1. El usuario selecciona el servicio deseado de la lista.<br> 2. El sistema muestra los detalles y opciones de contratación.<br> 3. El usuario confirma la solicitud.<br> 4. El sistema registra la solicitud y notifica al prestador del servicio. |
+| **Postcondición**       | La solicitud de servicio queda registrada y el prestador recibe una notificación.                                                                                                     |
+| **Excepciones**         | • Si el usuario no está autenticado, el sistema solicita iniciar sesión.<br> • Si el servicio no está disponible, el sistema informa de la indisponibilidad.                           |
+| **Rendimiento**         | El sistema debe responder en menos de 2 segundos al mostrar los detalles del servicio.                                                                                                |
+| **Frecuencia esperada** | 50 veces/día.                                                                                                                                                                         |
+| **Importancia**         | Alta                                                                                                                                                                                  |
+| **Comentarios**         | Este caso de uso es fundamental para la funcionalidad del sistema y debe mantenerse actualizado.                                                                                      |
+
+---
+
+Caso de Uso: Registro de Usuario
+
+| **Campo**               | **Descripción**                                                                                                                                                                         |
+|-------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Identificador y Nombre** | CU–002 Registro de Usuario                                                                                                                                                      |
+| **Versión**             | 1.0 (31/10/2024)                                                                                                                                                                      |
+| **Autores**             | Ameli Reyes                                                                                                                                                                           |
+| **Fuentes**             | Documentación del proyecto                                                                                                                                                            |
+| **Objetivos asociados** | • OBJ–02 Gestionar a los usuarios prestadores de servicios                                                                                                                            |
+| **Requisitos asociados**| • RF–002 Registro de usuarios                                                                                                                                                         |
+| **Descripción**         | Este caso de uso describe el proceso de registro de nuevos usuarios, permitiéndoles acceder a la plataforma proporcionando información personal y de contacto.                       |
+| **Precondición**        | El usuario debe proporcionar información de contacto válida y aceptar los términos de servicio.                                                                                       |
+| **Secuencia**           | 1. El usuario accede a la página de registro.<br> 2. El sistema presenta un formulario con los campos requeridos.<br> 3. El usuario completa el formulario y envía la información.<br> 4. El sistema verifica y registra al usuario. |
+| **Postcondición**       | El usuario queda registrado en el sistema y puede acceder a su cuenta.                                                                                                                |
+| **Excepciones**         | • Si el usuario no completa todos los campos, el sistema muestra un mensaje de error.<br> • Si el correo ya está en uso, el sistema solicita un correo alternativo.                 |
+| **Rendimiento**         | La respuesta tras enviar el formulario debe ser en menos de 3 segundos.                                                                                                               |
+| **Frecuencia esperada** | 20 veces/día.                                                                                                                                                                         |
+| **Importancia**         | Alta                                                                                                                                                                                  |
+| **Comentarios**         | Este caso de uso es esencial para la funcionalidad y la captación de nuevos usuarios.                                                                                                 |
+
+---
+
+Caso de Uso: Verificación de Usuario
+
+| **Campo**               | **Descripción**                                                                                                                                                                         |
+|-------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Identificador y Nombre** | CU–003 Verificación de Usuario                                                                                                                                                  |
+| **Versión**             | 1.0 (31/10/2024)                                                                                                                                                                      |
+| **Autores**             | Vanessa                                                                                                                                                                               |
+| **Fuentes**             | Documentación del proyecto                                                                                                                                                            |
+| **Objetivos asociados** | • OBJ–02 Gestionar a los usuarios prestadores de servicios                                                                                                                            |
+| **Requisitos asociados**| • RF–003 Verificación de usuarios                                                                                                                                                     |
+| **Descripción**         | Este caso de uso describe el proceso de verificación mediante la validación de identidad y revisión de credenciales de los usuarios prestadores de servicios.                        |
+| **Precondición**        | El usuario debe estar registrado y haber proporcionado la documentación requerida.                                                                                                    |
+| **Secuencia**           | 1. El sistema envía una solicitud de verificación.<br> 2. El usuario proporciona los documentos requeridos.<br> 3. El sistema revisa y valida los documentos.<br> 4. El sistema aprueba o rechaza la verificación. |
+| **Postcondición**       | El usuario queda verificado y puede ofrecer servicios en la plataforma.                                                                                                               |
+| **Excepciones**         | • Si los documentos no son válidos, el sistema rechaza la verificación y solicita nuevos documentos.<br> • Si no se puede verificar, se notifica para revisión manual.               |
+| **Rendimiento**         | La verificación automática debe completarse en menos de 10 segundos.                                                                                                                  |
+| **Frecuencia esperada** | 10 veces/semana.                                                                                                                                                                      |
+| **Importancia**         | Media                                                                                                                                                                                 |
+| **Comentarios**         | La verificación es importante para mantener la calidad y confianza en la plataforma.                                                                                                  |
+
+---
+
+Caso de Uso: Calificación de Servicios
+
+| **Campo**               | **Descripción**                                                                                                                                                                         |
+|-------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Identificador y Nombre** | CU–004 Calificación de Servicios                                                                                                                                               |
+| **Versión**             | 1.0 (31/10/2024)                                                                                                                                                                      |
+| **Autores**             | Ameli Reyes                                                                                                                                                                           |
+| **Fuentes**             | Documentación del proyecto                                                                                                                                                            |
+| **Objetivos asociados** | • OBJ–01 Gestionar los servicios ofrecidos por los usuarios                                                                                                                           |
+| **Requisitos asociados**| • RF–004 Calificación de servicios                                                                                                                                                    |
+| **Descripción**         | Este caso de uso describe el proceso mediante el cual los usuarios califican los servicios recibidos, proporcionando puntuación y comentarios.                                      |
+| **Precondición**        | El usuario debe haber completado la transacción de servicio para poder calificarlo.                                                                                                   |
+| **Secuencia**           | 1. El usuario accede a la sección de calificación.<br> 2. El sistema presenta un formulario para calificar el servicio y añadir comentarios.<br> 3. El usuario completa y envía la calificación.<br> 4. El sistema registra la calificación y la asocia con el perfil del prestador. |
+| **Postcondición**       | La calificación queda registrada y es visible en el perfil del prestador.                                                                                                            |
+| **Excepciones**         | • Si el usuario no completa la calificación, el sistema le recuerda que puede completarla más tarde.<br> • Si ocurre un error, el sistema solicita intentar más tarde.               |
+| **Rendimiento**         | La respuesta al enviar la calificación debe ser en menos de 2 segundos.                                                                                                               |
+| **Frecuencia esperada** | 30 veces/día.                                                                                                                                                                         |
+| **Importancia**         | Alta                                                                                                                                                                                  |
+| **Comentarios**         | Este caso de uso es fundamental para la retroalimentación de los prestadores y la mejora de la experiencia del usuario.                                                               |
+
+
 
 
 ###  3.  Requisitos no funcionales
