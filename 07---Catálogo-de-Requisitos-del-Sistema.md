@@ -393,6 +393,47 @@ Caso de Uso: Calificación de Servicios
 | **Importancia**         | Alta                                                                                                                                                                                  |
 | **Comentarios**         | Este caso de uso es fundamental para la retroalimentación de los prestadores y la mejora de la experiencia del usuario.                                                               |
 
+Caso de Uso: Cancelar Servicio
+
+| Campo                  | Descripción                                                                                                                                                                                                 |
+|------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Identificador y Nombre** | CU–002 Cancelar Servicio                                                                                                                                                                                    |
+| **Versión**            | 1.0 (12/11/2024)                                                                                                                                                                                            |
+| **Autores**            | Ana Kimberly                                                                                                                                                                                                |
+| **Fuentes**            | Documentación del proyecto                                                                                                                                                                                  |
+| **Objetivos asociados** | • OBJ–04 Gestionar la cancelación de servicios                                                                                                                                                               |
+| **Requisitos asociados** | • RF–002 Cancelar servicio                                                                                                                                                                                   |
+| **Descripción**        | Este caso de uso describe el proceso mediante el cual un usuario registrado solicita la cancelación de un servicio previamente contratado.                                                                  |
+| **Precondición**       | El usuario debe estar registrado, autenticado y tener un servicio contratado activo.                                                                                                                        |
+| **Secuencia**          | 1. El usuario selecciona la opción de cancelar el servicio en su perfil. <br> 2. El sistema muestra los detalles del servicio a cancelar. <br> 3. El usuario confirma la cancelación. <br> 4. El sistema registra la cancelación y notifica al prestador del servicio. |
+| **Postcondición**      | El servicio queda cancelado y el prestador es notificado.                                                                                                                                                    |
+| **Excepciones**        | • Si el usuario no está autenticado, el sistema solicita iniciar sesión. <br> • Si el servicio ya ha finalizado, el sistema informa que no es posible cancelarlo.                                          |
+| **Rendimiento**        | El sistema debe responder en menos de 2 segundos al mostrar los detalles de la cancelación.                                                                                                                |
+| **Frecuencia esperada** | 10 veces/día.                                                                                                                                                                                              |
+| **Importancia**        | Media                                                                                                                                                                                                       |
+| **Comentarios**        | Es importante asegurar que la cancelación no afecte otros procesos del sistema.                                                                                                                             |
+
+---
+Caso de Uso: Eliminar Usuario
+
+| Campo                  | Descripción                                                                                                                                                                                                 |
+|------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Identificador y Nombre** | CU–003 Eliminar Usuario                                                                                                                                                                                    |
+| **Versión**            | 1.0 (12/11/2024)                                                                                                                                                                                            |
+| **Autores**            | Ameli Reyes                                                                                                                                                                                              |
+| **Fuentes**            | Documentación del proyecto                                                                                                                                                                                  |
+| **Objetivos asociados** | • OBJ–05 Gestionar la eliminación de usuarios                                                                                                                                                                |
+| **Requisitos asociados** | • RF–003 Eliminar usuario                                                                                                                                                                                    |
+| **Descripción**        | Este caso de uso describe el proceso mediante el cual un administrador elimina a un usuario y todos los datos asociados.                                                                                    |
+| **Precondición**       | El administrador debe estar autenticado y autorizado para eliminar usuarios.                                                                                                                                |
+| **Secuencia**          | 1. El administrador selecciona el usuario a eliminar. <br> 2. El sistema muestra los datos asociados y las opciones de eliminación. <br> 3. El administrador confirma la eliminación. <br> 4. El sistema elimina al usuario y sus datos relacionados. |
+| **Postcondición**      | El usuario y sus datos son eliminados permanentemente del sistema.                                                                                                                                          |
+| **Excepciones**        | • Si el administrador no está autenticado, el sistema solicita iniciar sesión. <br> • Si el usuario tiene servicios pendientes, el sistema informa que no se puede eliminar hasta completar esos procesos. |
+| **Rendimiento**        | El sistema debe procesar la eliminación en menos de 3 segundos.                                                                                                                                             |
+| **Frecuencia esperada** | 2 veces/mes.                                                                                                                                                                                               |
+| **Importancia**        | Alta                                                                                                                                                                                                        |
+| **Comentarios**        | La eliminación de usuarios debe cumplir con las políticas de privacidad y protección de datos.                                                                                                             |
+
 
 ###  2.2.  Diagramas de casos de uso
  
