@@ -436,6 +436,8 @@ Caso de Uso: Eliminar Usuario
 
 
 ###  2.2.  Diagramas de casos de uso
+![image](https://github.com/user-attachments/assets/100d5a42-99f7-435c-91a1-b9b361cc201e)
+
  
 ![image](https://github.com/user-attachments/assets/19fda96c-3d02-45ff-b149-92dda447138a)
 
