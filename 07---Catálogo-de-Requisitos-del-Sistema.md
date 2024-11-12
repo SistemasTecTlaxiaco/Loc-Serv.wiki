@@ -194,6 +194,117 @@
 | **Comentarios**        | Este caso de uso es fundamental para retroalimentar a los prestadores de servicios y mejorar la experiencia del usuario. |
 
 
+| **RF–005**          | Actualización de datos                                                                                |
+|---------------------|-------------------------------------------------------------------------------------------------------|
+| **Versión**         | 1.0 (31/10/2024)                                                                                      |
+| **Autores**         | Vanessa (Organización del proyecto)                                                                   |
+| **Fuentes**         | Documentación del proyecto                                                                            |
+| **Objetivos asociados** | • OBJ–03 Mantener actualizada la información del usuario                                          |
+| **Requisitos asociados** | • RX–004 Edición de perfil                                                                       |
+| **Descripción**     | El sistema deberá permitir que los usuarios actualicen su información personal y de contacto.         |
+| **Precondición**    | El usuario debe estar autenticado en la plataforma.                                                   |
+| **Secuencia normal** | Paso Acción |
+| p1                  | El usuario accede a su perfil y selecciona la opción de actualización de datos.                       |
+| p2                  | El sistema presenta el formulario con la información actual del usuario.                              |
+| p3                  | El usuario modifica los datos deseados y envía la información.                                        |
+| p4                  | El sistema guarda los cambios y confirma la actualización.                                            |
+| **Postcondición**   | La información del usuario queda actualizada en la plataforma.                                        |
+| **Excepciones**     | Paso Acción |
+| pi                  | Si algún campo obligatorio está vacío, el sistema muestra un mensaje de error y no permite continuar, este caso de uso termina. |
+| **Rendimiento**     | Paso Cota de tiempo |
+| q1                  | Menos de 2 segundos para guardar los cambios.                                                         |
+| **Frecuencia esperada** | 15 veces / día                                                                                    |
+| **Importancia**     | Media                                                                                                 |
+| **Urgencia**        | Media                                                                                                 |
+| **Estado**          | Aprobado                                                                                              |
+| **Estabilidad**     | Alta                                                                                                  |
+| **Comentarios**     | La actualización de datos permite a los usuarios mantener su información vigente.                     |
+
+---
+
+| **RF-006**          | Eliminación de datos                                                                                          |
+|---------------------|-------------------------------------------------------------------------------------------------------|
+| **Versión**         | 1.0 (31/10/2024)                                                                                      |
+| **Autores**         | Ana Kimberly (Organización del proyecto)                                                              |
+| **Fuentes**         | Documentación del proyecto                                                                            |
+| **Objetivos asociados** | • OBJ–03 Gestionar la eliminación segura de datos                                                 |
+| **Requisitos asociados** | • RX–005 Política de privacidad                                                                  |
+| **Descripción**     | El sistema deberá permitir la eliminación de datos específicos del usuario bajo solicitud.            |
+| **Precondición**    | El usuario debe estar autenticado y autorizar la eliminación de los datos.                            |
+| **Secuencia normal** | Paso Acción |
+| p1                  | El usuario accede a su perfil y selecciona la opción de eliminación de datos.                         |
+| p2                  | El sistema solicita confirmación para proceder.                                                       |
+| p3                  | El usuario confirma la eliminación de los datos seleccionados.                                        |
+| p4                  | El sistema elimina los datos y muestra un mensaje de confirmación.                                    |
+| **Postcondición**   | Los datos específicos quedan eliminados de la plataforma.                                             |
+| **Excepciones**     | Paso Acción |
+| pi                  | Si el usuario cancela la acción, el sistema regresa al perfil sin eliminar datos, este caso de uso termina. |
+| **Rendimiento**     | Paso Cota de tiempo |
+| q1                  | Menos de 3 segundos para confirmar la eliminación.                                                    |
+| **Frecuencia esperada** | 5 veces / semana                                                                                  |
+| **Importancia**     | Alta                                                                                                  |
+| **Urgencia**        | Alta                                                                                                  |
+| **Estado**          | Aprobado                                                                                              |
+| **Estabilidad**     | Alta                                                                                                  |
+| **Comentarios**     | La eliminación de datos permite cumplir con las normativas de privacidad y confidencialidad.          |
+
+---
+
+| **RF–007**          | Modificación de datos                                                                                  |
+|---------------------|-------------------------------------------------------------------------------------------------------|
+| **Versión**         | 1.0 (31/10/2024)                                                                                      |
+| **Autores**         | Ameli Reyes (Organización del proyecto)                                                               |
+| **Fuentes**         | Documentación del proyecto                                                                            |
+| **Objetivos asociados** | • OBJ–03 Permitir a los usuarios modificar sus datos personales                                   |
+| **Requisitos asociados** | • RX–006 Verificación de identidad                                                               |
+| **Descripción**     | El sistema permitirá que los usuarios registrados modifiquen ciertos datos personales de su perfil.   |
+| **Precondición**    | El usuario debe estar autenticado en la plataforma.                                                   |
+| **Secuencia normal** | Paso Acción |
+| p1                  | El usuario accede a su perfil y selecciona la opción de modificar datos.                              |
+| p2                  | El sistema permite editar los campos modificables del perfil.                                         |
+| p3                  | El usuario realiza los cambios y guarda la información.                                               |
+| p4                  | El sistema verifica y guarda los cambios, confirmando la modificación.                                |
+| **Postcondición**   | Los datos modificados quedan actualizados en la plataforma.                                           |
+| **Excepciones**     | Paso Acción |
+| pi                  | Si algún campo obligatorio no está completo, el sistema muestra un mensaje de error, este caso de uso termina. |
+| **Rendimiento**     | Paso Cota de tiempo |
+| q1                  | Menos de 2 segundos para confirmar los cambios realizados.                                            |
+| **Frecuencia esperada** | 20 veces / día                                                                                    |
+| **Importancia**     | Media                                                                                                 |
+| **Urgencia**        | Media                                                                                                 |
+| **Estado**          | Aprobado                                                                                              |
+| **Estabilidad**     | Alta                                                                                                  |
+| **Comentarios**     | La modificación de datos permite a los usuarios tener control sobre la precisión de su perfil.        |
+
+---
+
+| **RF–008**          | Dar de baja a un usuario                                                                                      |
+|---------------------|-------------------------------------------------------------------------------------------------------|
+| **Versión**         | 1.0 (31/10/2024)                                                                                      |
+| **Autores**         | Vanessa (Organización del proyecto)                                                                   |
+| **Fuentes**         | Documentación del proyecto                                                                            |
+| **Objetivos asociados** | • OBJ–02 Gestionar la baja de usuarios de la plataforma                                           |
+| **Requisitos asociados** | • RX–007 Política de cancelación                                                                 |
+| **Descripción**     | El sistema permitirá a los usuarios solicitar la baja definitiva de la plataforma, eliminando su cuenta y datos asociados. |
+| **Precondición**    | El usuario debe estar autenticado y confirmar la solicitud de baja.                                   |
+| **Secuencia normal** | Paso Acción |
+| p1                  | El usuario accede a la configuración de cuenta y selecciona la opción de dar de baja su cuenta.       |
+| p2                  | El sistema solicita confirmación de la baja definitiva.                                               |
+| p3                  | El usuario confirma la baja de la cuenta.                                                             |
+| p4                  | El sistema elimina la cuenta y los datos asociados, y notifica la baja.                               |
+| **Postcondición**   | El usuario queda dado de baja de la plataforma y sus datos eliminados.                                |
+| **Excepciones**     | Paso Acción |
+| pi                  | Si el usuario cancela la acción, el sistema no realiza la baja y regresa a la configuración de cuenta. |
+| **Rendimiento**     | Paso Cota de tiempo |
+| q1                  | Menos de 5 segundos para procesar la baja.                                                            |
+| **Frecuencia esperada** | 2 veces / mes                                                                                     |
+| **Importancia**     | Alta                                                                                                  |
+| **Urgencia**        | Alta                                                                                                  |
+| **Estado**          | Aprobado                                                                                              |
+| **Estabilidad**     | Alta                                                                                                  |
+| **Comentarios**     | Este caso de uso es importante para respetar el derecho de los usuarios a dejar de utilizar la plataforma. |
+
+
 ###  2.1.  Casos de uso del Sistema
 
  Caso de Uso: Solicitar Servicio
