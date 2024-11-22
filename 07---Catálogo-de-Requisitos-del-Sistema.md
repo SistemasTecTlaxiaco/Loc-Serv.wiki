@@ -194,6 +194,35 @@
 | **Comentarios**        | Este caso de uso es fundamental para retroalimentar a los prestadores de servicios y mejorar la experiencia del usuario. |
 
 
+| **RF-05**               | **Buscar**                                                                                 |
+|-------------------------|---------------------------------------------------------------------------------------------|
+| **Versión**             | 1.0 (21/11/2024)                                                                           |
+| **Autores**             | [Ana Kimberly] (Organización del proyecto)                                                |
+| **Fuentes**             | Documentación del proyecto                                                                 |
+| **Objetivos asociados** | - OBJ–03 Permitir la búsqueda eficiente de información dentro del sistema                  |
+| **Requisitos asociados**| - RX–03 Requisitos relacionados                                                            |
+| **Descripción**         | El sistema deberá permitir al usuario realizar búsquedas específicas de datos dentro de la plataforma. |
+| **Precondición**        | El usuario debe estar autenticado en el sistema para realizar búsquedas personalizadas.    |
+| **Secuencia normal**    | **Paso** | **Acción**                                                                      |
+| p1                      | El usuario accede a la barra de búsqueda.                                                 |
+| p2                      | Introduce palabras clave relacionadas con los datos que desea encontrar.                  |
+| p3                      | El sistema realiza la búsqueda y muestra los resultados relevantes.                       |
+| p4                      | El usuario selecciona el resultado deseado para obtener más detalles.                     |
+| **Postcondición**       | Los resultados relevantes se presentan al usuario.                                         |
+| **Excepciones**         | **Paso** | **Acción**                                                                      |
+| pi                      | Si no se encuentran resultados, el sistema muestra un mensaje indicando la ausencia de coincidencias. |
+| **Rendimiento**         | **Paso** | **Cota de tiempo**                                                              |
+| q1                      | Menos de 2 segundos para mostrar resultados tras la búsqueda.                              |
+| **Frecuencia esperada** | Frecuente (varias veces al día)                                                            |
+| **Importancia**         | Alta                                                                                       |
+| **Urgencia**            | Media                                                                                      |
+| **Estado**              | Pendiente de aprobación                                                                    |
+| **Estabilidad**         | Alta                                                                                       |
+| **Comentarios**         | La funcionalidad de búsqueda es fundamental para garantizar la accesibilidad y eficiencia en el uso del sistema. |
+
+
+
+
 | **RF–005**          | Actualización de datos                                                                                |
 |---------------------|-------------------------------------------------------------------------------------------------------|
 | **Versión**         | 1.0 (31/10/2024)                                                                                      |
