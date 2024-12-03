@@ -12,6 +12,8 @@
 ![image](https://github.com/user-attachments/assets/b9b847a3-7e20-426e-ad82-4a3cc826831c)
 
 ## 5. DIAGRAMA DE COMPONENTES
+![image](https://github.com/user-attachments/assets/8b9f6abb-c44e-4249-b307-0d6250c5fb5f)
+
 ## 6. CONSIDERACIONES TECNICAS
 ## 6.1 Tecnologias
 ## 6.2 Restricciones
