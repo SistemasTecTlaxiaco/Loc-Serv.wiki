@@ -13,3 +13,5 @@
 [Conflictos pendientes de resolución](09---Conflictos-pendientes-de-resolución)
 
 [Glosario de términos](10---Glosario-de-términos)
+
+[Arquitectura de Software para Web 3.0](11---Arquitectura de Software para Web 3.0)
