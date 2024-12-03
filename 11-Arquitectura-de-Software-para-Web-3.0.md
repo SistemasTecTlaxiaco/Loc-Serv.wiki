@@ -52,7 +52,7 @@ El sistema **Intercambio de servicios locales en Web 3.0** es una plataforma des
 
 
 ## 2.2 Objetivos del diseño
-2.2 Objetivos del diseño
+
 El diseño del sistema de Intercambio de servicios locales en Web 3.0 tiene como objetivo principal crear una plataforma eficiente, segura y fácil de usar que aproveche las ventajas de la tecnología blockchain. Los objetivos específicos del diseño incluyen:
 1.	Seguridad en las transacciones: Diseñar un sistema que garantice la protección de los datos del usuario y la integridad de las transacciones.
 2.	Interacción intuitiva: Proveer una interfaz de usuario sencilla y accesible que facilite la integración de wallets digitales y la gestión de servicios ofrecidos y contratados.
