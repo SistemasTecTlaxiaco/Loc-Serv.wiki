@@ -81,4 +81,20 @@ ADMINISTRADOR DEL SISTEMA
 ![image](https://github.com/user-attachments/assets/8b9f6abb-c44e-4249-b307-0d6250c5fb5f)
 
 ## 6. CONSIDERACIONES TECNICAS
+### 6.1 Tecnologías
+
+**Blockchain y Criptomonedas**:  
+Debido a que la plataforma está basada en Web 3.0, se utilizarán tecnologías de blockchain para asegurar las transacciones de servicios a través de criptomonedas. Algunas de las plataformas o tecnologías que se podrán considerar son:
+
+- **Ethereum**: Para crear contratos inteligentes que gestionen los intercambios de servicios de forma segura.
+- **Smart Contracts**: Los contratos inteligentes serán esenciales para automatizar y asegurar las transacciones de intercambio de servicios.
+
+### 6.2 Restricciones
+
+Algunas posibles restricciones podrían ser:
+
+- **Escalabilidad de la Blockchain**: Las plataformas de blockchain, aunque seguras, pueden enfrentar limitaciones en cuanto a la cantidad de transacciones que pueden procesar por segundo.
+- **Costos de Gas**: En algunas blockchains como Ethereum, las transacciones pueden tener un costo asociado (gas fees), lo cual podría hacer que el intercambio de servicios sea menos atractivo si los costos son demasiado altos.
+- **Acceso a Tecnología Blockchain**: No todos los usuarios pueden tener conocimiento o acceso a tecnologías como criptomonedas o wallets.
+
 
