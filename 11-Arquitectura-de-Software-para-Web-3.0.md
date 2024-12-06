@@ -72,6 +72,10 @@ PRESTADOR DE SERVICIOS
 USUARIOS SOLICITANTES
 ![image](https://github.com/user-attachments/assets/1e46bb91-ab75-4691-969b-454b8ca11ebe)
 
+ADMINISTRADOR DEL SISTEMA 
+![image](https://github.com/user-attachments/assets/388001ce-6f0d-4f6c-b9ec-c37ae19b1499)
+
+
 
 ## 5. DIAGRAMA DE COMPONENTES
 ![image](https://github.com/user-attachments/assets/8b9f6abb-c44e-4249-b307-0d6250c5fb5f)
