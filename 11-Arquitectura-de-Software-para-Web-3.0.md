@@ -66,15 +66,15 @@ El diseño del sistema de Intercambio de servicios locales en Web 3.0 tiene como
 ![image](https://github.com/user-attachments/assets/73058121-8f34-4d9e-a3bb-c472572b626c)
 
 ## 4. DIAGRAMA DE SECUENCIA
+PRESTADOR DE SERVICIOS
 ![image](https://github.com/user-attachments/assets/b9b847a3-7e20-426e-ad82-4a3cc826831c)
+
+USUARIOS SOLICITANTES
+![image](https://github.com/user-attachments/assets/1e46bb91-ab75-4691-969b-454b8ca11ebe)
+
 
 ## 5. DIAGRAMA DE COMPONENTES
 ![image](https://github.com/user-attachments/assets/8b9f6abb-c44e-4249-b307-0d6250c5fb5f)
 
 ## 6. CONSIDERACIONES TECNICAS
-## 6.1 Tecnologias
-## 6.2 Restricciones
-## 7. INTERFACES PUBLICAS
-## 7.1 Endopoints de la API Web 3.0
-## 7.2 Contratos inteligentes 
-## 7.3 Protocolos de comunicacion
+
