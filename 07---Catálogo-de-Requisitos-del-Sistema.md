@@ -471,7 +471,7 @@ Caso de Uso: Eliminar Usuario
 ![image](https://github.com/user-attachments/assets/9cefb196-d4ea-4db7-95e2-dbae34c66e9c)
 
  
-![image](https://github.com/user-attachments/assets/19fda96c-3d02-45ff-b149-92dda447138a)
+![image](https://github.com/user-attachments/assets/301894a5-b051-49d5-8942-f97d6ba293e1)
 
 
 
