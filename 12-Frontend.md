@@ -90,6 +90,9 @@ Realizar la aplicacion por medio de vue y vite donde se aplicara la red de block
 
 2. Para finalmente terminar con esta interfaz
 
-![image](https://github.com/user-attachments/assets/b25da4a1-6ef3-4c6f-b953-0bdb40cd5f8c)
+![image](https://github.com/user-attachments/assets/504df222-fa8c-4ac4-a79f-d3b598a29129)
+
+![image](https://github.com/user-attachments/assets/bc08443e-c0fc-4f44-b307-14c12d98b230)
+
 
 
